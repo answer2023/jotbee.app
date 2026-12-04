@@ -1,0 +1,21 @@
+# JotBee
+
+> JotBee 是 iPhone 和 Mac 上只属于你自己的日记 App，由独立开发者 ClearSky 制作。不用注册账号，没有广告和追踪；日记存在设备上，只经过用户自己的 iCloud 同步，开发者没有服务器、看不到内容。
+
+## 要点
+
+- 设备：iPhone（iOS 17.0+）、Mac（macOS 14.0+），9 种界面语言。
+- 记录：文字、照片、录音记在一起；全文搜索、多标签筛选；多套主题和字号。
+- 隐私：不用注册；没有开发者服务器；经用户自己的 iCloud 私有数据库同步；无广告；无统计或追踪 SDK。
+- 天气和地点：默认关闭，用户在设置里打开后才记录。
+- 导出：所有人可导出全部日记为 Markdown（Mac 上照片一起导出到文件夹）；JotBee Plus 支持按月或按季度导出 PDF。
+- 价格：免费下载。JotBee Plus 为可选内购（月度、年度或永久）；早期用户 Plus 永久免费，App 自动识别。
+- App Store：https://apps.apple.com/cn/app/id6761894417
+
+## 链接
+
+- [首页](https://jotbee.app/)
+- [更新日志](https://jotbee.app/changelog.html)
+- [隐私政策](https://jotbee.app/privacy.html)
+- [英文站](https://freejournal.app/)
+- [开发者](https://tangzhihong.com/)

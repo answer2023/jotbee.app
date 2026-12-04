@@ -4,7 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JotBee — 随手记录，酿造生活</title>
-    <meta name="description" content="JotBee 是一款 iOS 与 macOS 双端日记 App。即开即写，iCloud 照片同步，AI Reflect 智能回应。完全免费，无内购无广告。">
+    <meta name="description" content="JotBee 是只属于你自己的日记 App，支持 iPhone 和 Mac。不用注册账号，没有广告和追踪；日记只经过你自己的 iCloud 同步，开发者看不到；随时导出 Markdown。免费下载。">
+    <link rel="canonical" href="https://jotbee.app/">
+    <link rel="alternate" hreflang="zh-CN" href="https://jotbee.app/">
+    <link rel="alternate" hreflang="en" href="https://freejournal.app/">
+    <meta name="apple-itunes-app" content="app-id=6761894417">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jotbee.app/">
+    <meta property="og:title" content="JotBee — 一个只属于你自己的记录空间">
+    <meta property="og:description" content="不用注册，没有广告；日记只经过你自己的 iCloud，开发者看不到。">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"JotBee","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 17.0+, macOS 14.0+","softwareVersion":"1.5","inLanguage":"zh-CN","description":"只属于你自己的日记 App。文字、照片、录音记在一起；不用注册账号，没有广告和追踪；日记存在设备上，经你自己的 iCloud 私有数据库同步，开发者没有服务器、看不到内容；可随时导出 Markdown。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","description":"免费下载；JotBee Plus 为可选内购（月度、年度或永久），早期用户 Plus 永久免费。"},"downloadUrl":"https://apps.apple.com/cn/app/id6761894417","url":"https://jotbee.app/","author":{"@type":"Organization","name":"ClearSky","url":"https://tangzhihong.com/"}}
+    </script>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"JotBee 的日记存在哪里？开发者能看到吗？","acceptedAnswer":{"@type":"Answer","text":"日记存在你的设备上；打开 iCloud 后，通过你自己 iCloud 账号的私有数据库同步到你的其他设备。JotBee 没有账号系统，也没有自己的服务器，开发者看不到你的日记。关掉 iCloud，日记就只留在本机。"}},
+    {"@type":"Question","name":"用 JotBee 需要注册账号吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。不用邮箱、不用手机号，打开就能写。"}},
+    {"@type":"Question","name":"JotBee 有广告或数据追踪吗？","acceptedAnswer":{"@type":"Answer","text":"没有广告，也没有接入任何统计或追踪 SDK。"}},
+    {"@type":"Question","name":"日记能导出吗？","acceptedAnswer":{"@type":"Answer","text":"能。所有人都可以把全部日记导出成 Markdown 纯文本，任何编辑器都能打开；Mac 上照片会一起导出到文件夹。JotBee Plus 另外支持按月或按季度导出 PDF。"}},
+    {"@type":"Question","name":"JotBee 收费吗？","acceptedAnswer":{"@type":"Answer","text":"免费下载，免费记录。JotBee Plus 是可选的付费功能，包括 PDF 导出、更多主题、更多笔记本和照片排版。早期用户 Plus 永久免费，App 自动识别，不用领码。"}},
+    {"@type":"Question","name":"JotBee 支持哪些设备？","acceptedAnswer":{"@type":"Answer","text":"iPhone（iOS 17 及以上）和 Mac（macOS 14 及以上），支持 9 种界面语言。"}},
+    {"@type":"Question","name":"JotBee 会记录我的位置吗？","acceptedAnswer":{"@type":"Answer","text":"默认不会。天气和地点默认关闭，需要你在设置里自己打开。"}}
+    ]}
+    </script>
     <link rel="icon" type="image/png" href="assets/favicon-jotbee.png">
     <link rel="apple-touch-icon" href="assets/favicon-jotbee.png">
     <link rel="stylesheet" href="styles.css">
@@ -13,7 +35,25 @@
 </head>
 <body>
     <a href="#main" class="skip-nav">跳到主要内容</a>
-    <div id="root"></div>
+    <div id="root">
+        <!-- 给搜索引擎和 AI 读取的静态摘要；页面脚本运行后会被替换。 -->
+        <main id="main" style="max-width:720px;margin:48px auto;padding:0 24px;line-height:1.7">
+            <h1>JotBee：一个只属于你自己的记录空间</h1>
+            <p>JotBee 是 iPhone 和 Mac 上的日记 App，由独立开发者 ClearSky 制作。文字、照片、录音记在一起，打开就写。</p>
+            <h2>隐私从架构开始</h2>
+            <ul>
+                <li>不用注册账号：不要邮箱，不要手机号。</li>
+                <li>没有开发者服务器：日记存在你的设备上，只经过你自己的 iCloud 同步，开发者看不到。</li>
+                <li>没有广告，不接入任何统计或追踪 SDK。</li>
+                <li>天气和地点默认关闭，需要时在设置里打开。</li>
+            </ul>
+            <h2>你的日记，你带得走</h2>
+            <p>全部日记随时导出成 Markdown；Mac 上照片一起导出。JotBee Plus 支持按月或按季度导出 PDF。</p>
+            <h2>价格</h2>
+            <p>免费下载，免费记录。JotBee Plus 可选；早期用户 Plus 永久免费，App 自动识别。</p>
+            <p>支持 iOS 17.0+ 和 macOS 14.0+，9 种界面语言。<a href="https://apps.apple.com/cn/app/id6761894417">App Store 下载</a> · <a href="privacy.html">隐私政策</a> · <a href="changelog.html">更新日志</a></p>
+        </main>
+    </div>
     <script src="jotbee.js" defer></script>
 </body>
 </html>

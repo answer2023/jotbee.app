@@ -162,8 +162,6 @@ const SubNav = () => /*#__PURE__*/React.createElement("div", {
 }, "\u529F\u80FD"), /*#__PURE__*/React.createElement("a", {
   href: "#privacy"
 }, "\u9690\u79C1"), /*#__PURE__*/React.createElement("a", {
-  href: "#ai"
-}, "AI"), /*#__PURE__*/React.createElement("a", {
   href: "#story"
 }, "\u6545\u4E8B"), /*#__PURE__*/React.createElement("a", {
   href: "#download"
@@ -198,7 +196,7 @@ const Hero = () => /*#__PURE__*/React.createElement("section", {
   className: "btn btn-ghost"
 }, "\u4E86\u89E3\u66F4\u591A")), /*#__PURE__*/React.createElement("div", {
   className: "product-hero-meta"
-}, "v1.4.0 \xB7 iOS 17.0+ \xB7 macOS 14.0+ \xB7 \u5B8C\u5168\u514D\u8D39")), /*#__PURE__*/React.createElement("div", {
+}, "v1.5 \xB7 iOS 17.0+ \xB7 macOS 14.0+ \xB7 \u514D\u8D39\u4E0B\u8F7D")), /*#__PURE__*/React.createElement("div", {
   className: "devices-row",
   style: {
     maxWidth: "720px",
@@ -249,7 +247,7 @@ const Hero = () => /*#__PURE__*/React.createElement("section", {
   className: "iphone-reflect"
 }, /*#__PURE__*/React.createElement("div", {
   className: "iphone-reflect-label"
-}, "AI REFLECT"), /*#__PURE__*/React.createElement("div", {
+}, "EXPORT"), /*#__PURE__*/React.createElement("div", {
   className: "iphone-reflect-line"
 }), /*#__PURE__*/React.createElement("div", {
   className: "iphone-reflect-line short"
@@ -296,15 +294,15 @@ const Stats = () => /*#__PURE__*/React.createElement("section", {
   className: "stat"
 }, /*#__PURE__*/React.createElement("div", {
   className: "stat-num"
-}, "7+"), /*#__PURE__*/React.createElement("div", {
+}, "9"), /*#__PURE__*/React.createElement("div", {
   className: "stat-label"
-}, "AI \u5F15\u64CE\u53EF\u9009")), /*#__PURE__*/React.createElement("div", {
+}, "\u79CD\u754C\u9762\u8BED\u8A00")), /*#__PURE__*/React.createElement("div", {
   className: "stat"
 }, /*#__PURE__*/React.createElement("div", {
   className: "stat-num"
-}, "\u514D\u8D39"), /*#__PURE__*/React.createElement("div", {
+}, "0"), /*#__PURE__*/React.createElement("div", {
   className: "stat-label"
-}, "\u65E0\u5185\u8D2D\u65E0\u5E7F\u544A")))));
+}, "\u65E0\u5E7F\u544A\u4E0D\u8FFD\u8E2A")))));
 const FeaturesGrid = () => {
   const items = [{
     icon: "bolt",
@@ -328,8 +326,8 @@ const FeaturesGrid = () => {
     desc: "8 套主题，5 级字号，找到你的舒适区。"
   }, {
     icon: "key",
-    title: "用你的 Key",
-    desc: "AI 用你自己的 API Key，费用透明。"
+    title: "随时导出",
+    desc: "全部日记导出 Markdown，数据随时带走。"
   }, {
     icon: "cloud",
     title: "iCloud 同步",
@@ -397,12 +395,12 @@ const CTA = () => /*#__PURE__*/React.createElement("section", {
   className: "eyebrow"
 }, "\u5F00\u59CB\u8BB0\u5F55"), /*#__PURE__*/React.createElement("h2", {
   className: "headline-section"
-}, "\u5B8C\u5168\u514D\u8D39\uFF0C\u4E0B\u8F7D\u5373\u7528\u3002"), /*#__PURE__*/React.createElement("p", {
+}, "\u4E0B\u8F7D\u5373\u7528\uFF0C\u4E0D\u7528\u6CE8\u518C\u3002"), /*#__PURE__*/React.createElement("p", {
   className: "subtitle",
   style: {
     margin: "16px auto 0"
   }
-}, "\u65E0\u8BD5\u7528\u671F\uFF0C\u65E0\u5185\u8D2D\uFF0C\u65E0\u5E7F\u544A\u3002"), /*#__PURE__*/React.createElement("div", {
+}, "\u65E0\u5E7F\u544A\uFF0C\u4E0D\u8FFD\u8E2A\u3002\u53EF\u9009 JotBee Plus\uFF0C\u65E9\u671F\u7528\u6237\u6C38\u4E45\u514D\u8D39\u3002"), /*#__PURE__*/React.createElement("div", {
   className: "cta-buttons"
 }, /*#__PURE__*/React.createElement("a", {
   href: "https://apps.apple.com/app/jotbee/id6761894417",
@@ -463,8 +461,8 @@ const App = () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PU
   desc: "\u65E5\u8BB0\u6570\u636E\u672C\u5730\u5B58\u50A8\uFF0C\u4E0D\u8FD0\u8425\u670D\u52A1\u5668\uFF0C\u6211\u4EEC\u65E0\u6CD5\u63A5\u89E6\u4F60\u7684\u4EFB\u4F55\u6570\u636E\u3002\u7167\u7247\u901A\u8FC7 iCloud \u5728 iPhone \u548C Mac \u4E4B\u95F4\u81EA\u52A8\u540C\u6B65\uFF0C\u5B89\u5168\u7531 Apple \u4FDD\u969C\u3002",
   dark: true
 }), /*#__PURE__*/React.createElement(FeatureBlock, {
-  eyebrow: "AI Reflect",
-  title: "AI \u5E2E\u4F60\u56DE\u5FC6\u3002",
-  desc: "\u5199\u5B8C\u65E5\u8BB0\uFF0CAI Reflect \u7ED9\u4F60\u6E29\u6696\u7684\u56DE\u5E94\u3002\u50CF\u4E00\u4E2A\u61C2\u4F60\u7684\u670B\u53CB\uFF0C\u966A\u4F60\u91CD\u65B0\u770B\u89C1\u90A3\u4E9B\u503C\u5F97\u8BB0\u4F4F\u7684\u77AC\u95F4\u3002"
+  eyebrow: "随时导出",
+  title: "\u4F60\u7684\u65E5\u8BB0\uFF0C\u4F60\u5E26\u5F97\u8D70\u3002",
+  desc: "\u5168\u90E8\u65E5\u8BB0\u4E00\u952E\u5BFC\u51FA\u6210 Markdown\uFF0C\u4EFB\u4F55\u7F16\u8F91\u5668\u90FD\u80FD\u6253\u5F00\u3002\u4E0D\u9501\u5728 App \u91CC\uFF0C\u54EA\u5929\u60F3\u6362\u5730\u65B9\uFF0C\u968F\u65F6\u5E26\u8D70\u3002"
 }), /*#__PURE__*/React.createElement(FeaturesGrid, null), /*#__PURE__*/React.createElement(Story, null), /*#__PURE__*/React.createElement(CTA, null)), /*#__PURE__*/React.createElement(Footer, null));
 ReactDOM.createRoot(document.getElementById("root")).render(/*#__PURE__*/React.createElement(App, null));
