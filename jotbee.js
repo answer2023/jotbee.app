@@ -306,8 +306,8 @@ const Stats = () => /*#__PURE__*/React.createElement("section", {
 const FeaturesGrid = () => {
   const items = [{
     icon: "bolt",
-    title: "自动记录天气",
-    desc: "写日记的瞬间，当时的天气和温度自动钉在这条记忆上。"
+    title: "天气和地点，可选",
+    desc: "在设置里打开后，写日记时会顺手记下当时的天气和地点；不想记就一直关着。"
   }, {
     icon: "mic",
     title: "语音写日记",

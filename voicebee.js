@@ -233,7 +233,7 @@ const FeaturesGrid = () => {
   }, {
     icon: "chip",
     title: "多引擎",
-    desc: "Ollama · Claude · DeepSeek · Gemini · OpenAI。"
+    desc: "本地模型和多家云端大模型，接口由你自己填写。"
   }, {
     icon: "book",
     title: "历史记录",
@@ -329,7 +329,7 @@ const Changelog = () => /*#__PURE__*/React.createElement("section", {
   className: "changelog-entry"
 }, /*#__PURE__*/React.createElement("h3", null, "v1.1.0 ", /*#__PURE__*/React.createElement("span", {
   className: "changelog-date"
-}, "2026.04.14")), /*#__PURE__*/React.createElement("ul", null, /*#__PURE__*/React.createElement("li", null, "\u6DA6\u8272\u6A21\u5F0F\u5168\u9762\u5347\u7EA7 \u2014 \u6D41\u5F0F\u54CD\u5E94\uFF0C\u9996\u5B57 ~0.5 \u79D2\u51FA\u73B0"), /*#__PURE__*/React.createElement("li", null, "\u6D6E\u7A97\u5B9E\u65F6\u663E\u793A AI \u6DA6\u8272\u8FC7\u7A0B"), /*#__PURE__*/React.createElement("li", null, "\u652F\u6301 Ollama / Claude / DeepSeek / Gemini \u5168\u5F15\u64CE\u6D41\u5F0F\u8F93\u51FA"), /*#__PURE__*/React.createElement("li", null, "SSE \u89E3\u6790\u4F18\u5316\uFF0C\u517C\u5BB9\u6240\u6709\u4E3B\u6D41 AI \u534F\u8BAE"))), /*#__PURE__*/React.createElement("div", {
+}, "2026.04.14")), /*#__PURE__*/React.createElement("ul", null, /*#__PURE__*/React.createElement("li", null, "\u6DA6\u8272\u6A21\u5F0F\u5168\u9762\u5347\u7EA7 \u2014 \u6D41\u5F0F\u54CD\u5E94\uFF0C\u9996\u5B57 ~0.5 \u79D2\u51FA\u73B0"), /*#__PURE__*/React.createElement("li", null, "\u6D6E\u7A97\u5B9E\u65F6\u663E\u793A AI \u6DA6\u8272\u8FC7\u7A0B"), /*#__PURE__*/React.createElement("li", null, "\u652F\u6301\u672C\u5730\u6A21\u578B\u4E0E\u4E91\u7AEF\u5927\u6A21\u578B\u6D41\u5F0F\u8F93\u51FA"), /*#__PURE__*/React.createElement("li", null, "SSE \u89E3\u6790\u4F18\u5316\uFF0C\u517C\u5BB9\u6240\u6709\u4E3B\u6D41 AI \u534F\u8BAE"))), /*#__PURE__*/React.createElement("div", {
   className: "changelog-entry"
 }, /*#__PURE__*/React.createElement("h3", null, "v1.0.0 ", /*#__PURE__*/React.createElement("span", {
   className: "changelog-date"
