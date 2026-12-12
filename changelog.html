@@ -1,122 +1,227 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JotBee 更新日志</title>
-    <meta name="description" content="JotBee 的每一次可感知改进：新功能、体验优化与问题修复。">
-    <link rel="icon" type="image/png" href="assets/favicon-jotbee.png">
-    <link rel="apple-touch-icon" href="assets/favicon-jotbee.png">
-    <link rel="stylesheet" href="styles.css">
-    <style>
-        .changelog-wrap { max-width: 720px; margin: 0 auto; padding: 96px 24px 120px; }
-        .changelog-wrap h1 { font-size: 40px; letter-spacing: -0.02em; margin-bottom: 8px; }
-        .changelog-meta { color: var(--text-tertiary); font-size: 15px; margin-bottom: 48px; }
-        .changelog-back { display: inline-block; margin-bottom: 40px; color: var(--accent); text-decoration: none; font-size: 15px; }
-        .changelog-back:hover { text-decoration: underline; }
-        .release { margin-bottom: 56px; }
-        .release-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
-        .release-head h2 { font-size: 22px; letter-spacing: -0.01em; margin: 0; }
-        .release-badge { font-size: 12px; padding: 3px 10px; border-radius: 999px; background: var(--accent); color: #fff; white-space: nowrap; }
-        .release-badge.badge-live { background: #27AE60; }
-        .release-date { color: var(--text-tertiary); font-size: 14px; }
-        .release ul { padding-left: 20px; margin: 12px 0 0; }
-        .release li { color: var(--text-secondary); font-size: 17px; line-height: 1.65; margin: 10px 0; }
-        .release li strong { color: var(--text-primary); }
-        .release-note { color: var(--text-tertiary); font-size: 14px; margin-top: 10px; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'">
+<title>更新日志 · JotBee</title>
+<meta name="description" content="JotBee 的每一次可感知改进：新功能、体验优化与问题修复。">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="/assets/favicon-jotbee.png">
+<link rel="apple-touch-icon" href="/assets/favicon-jotbee.png">
+<link rel="canonical" href="https://jotbee.app/changelog.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jotbee.app/changelog.html">
+<meta property="og:title" content="更新日志">
+<meta property="og:description" content="JotBee 的每一次可感知改进：新功能、体验优化与问题修复。">
+<meta property="og:image" content="https://jotbee.app/assets/jotbee-icon-512.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/serif-900-core.woff2">
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/site.css">
+
 </head>
 <body>
-    <div class="changelog-wrap">
-        <a class="changelog-back" href="index.html">← 返回 JotBee</a>
-        <h1>更新日志</h1>
-        <p class="changelog-meta">JotBee 的每一次可感知改进，都记在这里。</p>
-
-        <div class="release">
-            <div class="release-head">
-                <h2>v1.4.0</h2>
-                <span class="release-badge badge-live">当前版本</span>
-            </div>
-            <ul>
-                <li><strong>录音</strong> — 日记里可以录一段或几段语音，iPhone 和 Mac 都能录、能听，随 iCloud 同步</li>
-                <li><strong>记录地址</strong> — 在设置里打开「记录地址」，新日记会记下所在的街道和城市</li>
-                <li><strong>移动日记</strong> — 日记可以移到其他笔记本，Mac 上直接把卡片拖到侧栏</li>
-                <li><strong>看照片</strong> — 点照片直接看大图，可以放大、左右翻页、保存到相册</li>
-            </ul>
+<a href="#main" class="skip">跳到正文</a>
+<div class="wrap">
+<nav class="nav" aria-label="主导航">
+  <a href="/" class="brand"><img class="app-icon" src="/assets/jotbee-icon-192.png" width="28" height="28" alt="">JotBee</a>
+  <div class="links">
+    <a href="/#features">功能</a><a href="/#privacy">隐私</a><a href="/#pricing">价格</a><a href="/changelog.html" aria-current="page">更新日志</a><a href="https://apps.apple.com/cn/app/id6761894417" class="btn btn-sm">App Store</a>
+  </div>
+</nav>
+</div>
+<main id="main">
+<div class="page">
+  <header class="page-head">
+    <h1 class="h1-page">更新日志</h1>
+    <p>JotBee 的每一次可感知改进，都记在这里。</p>
+  </header>
+  <div class="group">
+    <div>
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">v1.5.3</h2>
+          <span class="date">2026-12-11</span><span class="small cur">当前版本</span>
         </div>
+        <div class="items">
+<ul>
+<li><strong>时间线滚动</strong> — 修复同一天有多篇带照片的日记时，时间线滚动可能卡住的问题。</li>
+</ul>
 
-        <div class="release">
-            <div class="release-head">
-                <h2>v1.3.0</h2>
-            </div>
-            <ul>
-                <li><strong>全文搜索</strong> — 正文和标签都能搜</li>
-                <li><strong>标签筛选</strong> — 点一下只看某个标签，可以多选组合</li>
-                <li><strong>带图日记更流畅</strong> — 照片后台处理，不卡顿</li>
-                <li><strong>Mac 版焕新设计</strong> — 搜索收进标题栏放大镜（⌘F），字号回到系统默认，字号和配色统一放进设置</li>
-            </ul>
         </div>
+      </section>
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">v1.5.2</h2>
+          <span class="date">2026-12-08</span>
+        </div>
+        <div class="items">
+<ul>
+<li><strong>设置不再闪退</strong> — 修复启动后很快打开设置会闪退的问题。</li>
+<li><strong>iPad 反馈按钮</strong> — 修复 iPad 上反馈按钮卡住的问题。</li>
+<li><strong>拍照不再闪退</strong> — 修复没有摄像头的设备拍照时闪退的问题。</li>
+<li><strong>输入框显示</strong> — 修复部分字体下输入框第一行被裁切的问题。</li>
+<li><strong>正文行距</strong> — 行距加大，读起来更舒服。</li>
+</ul>
 
-        <div class="release">
-            <div class="release-head">
-                <h2>v1.2.3</h2>
-            </div>
-            <ul>
-                <li><strong>补写过去的日子</strong> — 写日记前可以先选日期，把内容记到过去的某一天；已经写好的日记也能修改日期。补写后会自动跳到那一天，不用手动往下翻。</li>
-                <li><strong>界面焕新</strong> — 卡片、间距与配色整体调整，去掉了区块之间的硬分隔线，改用留白与光影分层，读起来更柔和。</li>
-                <li><strong>文字更清晰</strong> — 全部 8 套主题的次要文字对比度提升到无障碍标准，弱光环境下不再需要凑近看。</li>
-                <li><strong>修复卡片边界消失</strong> — 修复了列表滚动到下半屏时，白色卡片与背景渐变同色、边界逐渐溶解的问题。</li>
-                <li><strong>主题细节修正</strong> — 「石墨」主题此前的强调色与普通文字几乎同色，等于没有强调色，现已重新调校；深色主题下的标签底色也从「几乎看不见」恢复为清晰可辨。</li>
-            </ul>
         </div>
+      </section>
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">v1.5.1</h2>
+          <span class="date">2026-12-05</span>
+        </div>
+        <div class="items">
+<ul>
+<li><strong>早期用户自动识别</strong> — 修复早期用户没有被自动识别的问题。早期用户会自动解锁 JotBee Plus，联网后还会再核对一次。</li>
+</ul>
 
-        <div class="release">
-            <div class="release-head">
-                <h2>v1.2.2</h2>
-            </div>
-            <ul>
-                <li><strong>照片更大更好看</strong> — 日记照片改为朋友圈式布局：单图大幅展示，多图两列 / 三列方格宫格，文字移到照片下方；横版竖版照片统一圆角，观感更和谐。</li>
-                <li><strong>笔记本拖拽排序</strong> — 长按笔记本卡片「拿起」，左右拖动即可调整顺序（Mac 上直接拖动侧栏）。新建的笔记本不再永远排在最后，想放最前就放最前。</li>
-                <li><strong>合并日记</strong> — 把一个笔记本的全部日记一键并入另一个笔记本，按时间线自然排列，一条不丢；原笔记本保留，方便继续使用或删除。</li>
-                <li><strong>照片加载提速</strong> — 缩略图改用系统级降采样并缓存，翻看带照片的日记明显更流畅，内存占用更低。</li>
-                <li><strong>全局字号全面生效</strong> — 设置里的字号调整现在作用于所有界面，不再有「漏网」的页面。</li>
-                <li><strong>回顾显示修复</strong> — 修复生成完成后同一条回应出现两张相同卡片的问题，现在生成结束内容会直接落进日记。</li>
-            </ul>
         </div>
+      </section>
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">v1.5.0</h2>
+          <span class="date">2026-12-03</span>
+        </div>
+        <div class="items">
+<ul>
+<li><strong>四种照片排版</strong> — 经典、竖列、拍立得、杂志。</li>
+<li><strong>照片点赞、星标、评论</strong> — 单张照片都可以；星标照片集中在「我的收藏」。</li>
+<li><strong>PDF 导出更好看</strong> — 第一张照片做封面，照片不裁切，一组照片不拆页。</li>
+<li><strong>更流畅</strong> — iPhone 和 Mac 上滚动、打字、打开笔记本都更流畅。</li>
+<li><strong>推出 JotBee Plus</strong> — 付费版上线前就在用的人是早期用户，Plus 永久免费，App 自动识别。</li>
+</ul>
 
-        <div class="release">
-            <div class="release-head">
-                <h2>iCloud 同步修复</h2>
-                <span class="release-badge badge-live">服务端修复 · 已生效</span>
-                <span class="release-date">2026-08-13</span>
-            </div>
-            <ul>
-                <li><strong>iPhone 与 Mac 双端同步恢复</strong> — 修复了云端数据库配置缺失导致心情、天气、照片等字段无法同步、进而阻断双端互通的问题。无需更新 App，重新启动 JotBee 即自动恢复同步，历史日记会自动汇合到所有设备。</li>
-            </ul>
         </div>
+      </section>
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">v1.4.1</h2>
+          <span class="date">2026-11-02</span>
+        </div>
+        <div class="items">
+<ul>
+<li><strong>9 种界面语言</strong> — 设置里随时切换。</li>
+<li><strong>PDF 分段导出</strong> — 可按月或按季度分段导出，带进度、可取消。</li>
+<li><strong>正文字体</strong> — 可以自己选。</li>
+<li><strong>日记时间</strong> — 可以修改，同一天的先后顺序也能调。</li>
+</ul>
 
-        <div class="release">
-            <div class="release-head">
-                <h2>v1.2.1</h2>
-            </div>
-            <ul>
-                <li><strong>天气更尊重你的选择</strong> — 天气记录默认关闭，只在你主动开启时才请求定位权限。</li>
-                <li><strong>iPad 分享修复</strong> — 修复 iPad 上分享日记时的崩溃。</li>
-                <li>导出文件与反馈页统一使用 JotBee 名称。</li>
-            </ul>
         </div>
+      </section>
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">v1.4.0</h2>
+          <span class="date">2026-10-26</span>
+        </div>
+        <div class="items">
+<ul>
+<li><strong>录音</strong> — 日记里可以录一段或几段语音，iPhone 和 Mac 都能录、能听，随 iCloud 同步</li>
+<li><strong>记录地址</strong> — 在设置里打开「记录地址」，新日记会记下所在的街道和城市</li>
+<li><strong>移动日记</strong> — 日记可以移到其他笔记本，Mac 上直接把卡片拖到侧栏</li>
+<li><strong>看照片</strong> — 点照片直接看大图，可以放大、左右翻页、保存到相册</li>
+</ul>
 
-        <div class="release">
-            <div class="release-head">
-                <h2>v1.2.0</h2>
-            </div>
-            <ul>
-                <li><strong>macOS 版正式更名 JotBee</strong> — 双端名称统一。</li>
-                <li><strong>天气数据来源透明</strong> — 全部天气展示界面标注  Weather 及数据来源。</li>
-                <li><strong>AI 功能更从容</strong> — 未配置 AI 服务时优雅提示，不再影响正常写日记。</li>
-            </ul>
-            <p class="release-note">更早版本的改动未在此逐条列出。</p>
         </div>
+      </section>
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">v1.3.0</h2>
+          <span class="date">2026-10-18</span>
+        </div>
+        <div class="items">
+<ul>
+<li><strong>全文搜索</strong> — 正文和标签都能搜</li>
+<li><strong>标签筛选</strong> — 点一下只看某个标签，可以多选组合</li>
+<li><strong>带图日记更流畅</strong> — 照片后台处理，不卡顿</li>
+<li><strong>Mac 版焕新设计</strong> — 搜索收进标题栏放大镜（⌘F），字号回到系统默认，字号和配色统一放进设置</li>
+</ul>
+
+        </div>
+      </section>
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">v1.2.3</h2>
+          <span class="date">2026-08-30</span>
+        </div>
+        <div class="items">
+<ul>
+<li><strong>补写过去的日子</strong> — 写日记前可以先选日期，把内容记到过去的某一天；已经写好的日记也能修改日期。补写后会自动跳到那一天，不用手动往下翻。</li>
+<li><strong>界面焕新</strong> — 卡片、间距与配色整体调整，去掉了区块之间的硬分隔线，改用留白与光影分层，读起来更柔和。</li>
+<li><strong>文字更清晰</strong> — 全部 8 套主题的次要文字对比度提升到无障碍标准，弱光环境下不再需要凑近看。</li>
+<li><strong>修复卡片边界消失</strong> — 修复了列表滚动到下半屏时，白色卡片与背景渐变同色、边界逐渐溶解的问题。</li>
+<li><strong>主题细节修正</strong> — 「石墨」主题此前的强调色与普通文字几乎同色，等于没有强调色，现已重新调校；深色主题下的标签底色也从「几乎看不见」恢复为清晰可辨。</li>
+</ul>
+
+        </div>
+      </section>
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">v1.2.2</h2>
+          <span class="date">2026-08-19</span>
+        </div>
+        <div class="items">
+<ul>
+<li><strong>照片更大更好看</strong> — 日记照片改为朋友圈式布局：单图大幅展示，多图两列 / 三列方格宫格，文字移到照片下方；横版竖版照片统一圆角，观感更和谐。</li>
+<li><strong>笔记本拖拽排序</strong> — 长按笔记本卡片「拿起」，左右拖动即可调整顺序（Mac 上直接拖动侧栏）。新建的笔记本不再永远排在最后，想放最前就放最前。</li>
+<li><strong>合并日记</strong> — 把一个笔记本的全部日记一键并入另一个笔记本，按时间线自然排列，一条不丢；原笔记本保留，方便继续使用或删除。</li>
+<li><strong>照片加载提速</strong> — 缩略图改用系统级降采样并缓存，翻看带照片的日记明显更流畅，内存占用更低。</li>
+<li><strong>全局字号全面生效</strong> — 设置里的字号调整现在作用于所有界面，不再有「漏网」的页面。</li>
+<li><strong>回顾显示修复</strong> — 修复生成完成后同一条回应出现两张相同卡片的问题，现在生成结束内容会直接落进日记。</li>
+</ul>
+
+        </div>
+      </section>
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">iCloud 同步修复</h2>
+          <span class="date">2026-08-13</span><span class="small cur">服务端修复 · 已生效</span>
+        </div>
+        <div class="items">
+<ul>
+<li><strong>iPhone 与 Mac 双端同步恢复</strong> — 修复了云端数据库配置缺失导致心情、天气、照片等字段无法同步、进而阻断双端互通的问题。无需更新 App，重新启动 JotBee 即自动恢复同步，历史日记会自动汇合到所有设备。</li>
+</ul>
+
+        </div>
+      </section>
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">v1.2.1</h2>
+          <span class="date">2026.08</span>
+        </div>
+        <div class="items">
+<ul>
+<li><strong>天气更尊重你的选择</strong> — 天气记录默认关闭，只在你主动开启时才请求定位权限。</li>
+<li><strong>iPad 分享修复</strong> — 修复 iPad 上分享日记时的崩溃。</li>
+<li>导出文件与反馈页统一使用 JotBee 名称。</li>
+</ul>
+
+        </div>
+      </section>
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">v1.2.0</h2>
+          <span class="date">2026-07-08</span>
+        </div>
+        <div class="items">
+<ul>
+<li><strong>macOS 版正式更名 JotBee</strong> — 双端名称统一。</li>
+<li><strong>天气数据来源透明</strong> — 全部天气展示界面标注 Weather 及数据来源。</li>
+</ul>
+
+        </div>
+      </section>
     </div>
+    <p class="small">更早版本的改动未在此逐条列出。</p>
+  </div>
+</div>
+
+</main>
+<footer class="site-foot">
+  <div class="in">
+    <span class="l"><span>JotBee · ClearSky 出品</span><span>本站无统计、无 Cookie、无第三方脚本。</span></span>
+    <span class="r"><a href="/changelog.html" class="inline is-muted">更新日志</a><a href="/privacy.html" class="inline is-muted">隐私政策</a><a href="https://freejournal.app/" class="inline is-muted" hreflang="en" lang="en">English</a><a href="/voicebee.html" class="inline is-muted">VoiceBee</a><a href="https://tangzhihong.com/" class="inline is-muted">开发者</a><a href="mailto:hi@tangzhihong.com" class="inline is-muted">联系</a></span>
+  </div>
+</footer>
 </body>
 </html>

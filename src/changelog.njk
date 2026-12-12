@@ -1,0 +1,31 @@
+---
+layout: base.njk
+title: 更新日志
+description: JotBee 的每一次可感知改进：新功能、体验优化与问题修复。
+nav: changelog
+permalink: /changelog.html
+---
+<div class="page">
+  <header class="page-head">
+    <h1 class="h1-page">更新日志</h1>
+    <p>JotBee 的每一次可感知改进，都记在这里。</p>
+  </header>
+  <div class="group">
+    <div>
+      {%- for e in collections.changelogDesc %}
+      <section class="entry release">
+        <div class="vhead">
+          <h2 class="ver">{% if not e.data.plain %}v{% endif %}{{ e.data.version }}</h2>
+          <span class="date">{{ e.data.dateLabel or (e.date | isoDate) }}</span>
+          {%- if loop.first %}<span class="small cur">当前版本</span>{% endif %}
+          {%- if e.data.note %}<span class="small cur">{{ e.data.note }}</span>{% endif %}
+        </div>
+        <div class="items">
+{{ e.templateContent | safe }}
+        </div>
+      </section>
+      {%- endfor %}
+    </div>
+    <p class="small">更早版本的改动未在此逐条列出。</p>
+  </div>
+</div>

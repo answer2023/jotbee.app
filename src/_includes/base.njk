@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'">
+<title>{% if page.url == "/" %}JotBee — 随手记录，酿造生活{% else %}{{ title }} · {{ site.name }}{% endif %}</title>
+<meta name="description" content="{{ description or site.description }}">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="/assets/favicon-jotbee.png">
+<link rel="apple-touch-icon" href="/assets/favicon-jotbee.png">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{% if page.url == "/" %}<link rel="alternate" hreflang="zh-CN" href="https://jotbee.app/">
+<link rel="alternate" hreflang="en" href="https://freejournal.app/">
+<meta name="apple-itunes-app" content="app-id=6761894417">
+{% endif %}<meta property="og:type" content="website">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ ogTitle or title or 'JotBee' }}">
+<meta property="og:description" content="{{ ogDescription or description or '不用注册，没有广告；日记只经过你自己的 iCloud，开发者看不到。' }}">
+<meta property="og:image" content="{{ site.url }}/assets/jotbee-icon-512.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/serif-900-core.woff2">
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/site.css">
+{% if page.url == "/" %}{% include "ld-home.njk" %}{% endif %}
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<div class="wrap">
+<nav class="nav" aria-label="主导航">
+  <a href="/" class="brand"><img class="app-icon" src="/assets/jotbee-icon-192.png" width="28" height="28" alt="">JotBee</a>
+  <div class="links">
+    <a href="/#features">功能</a><a href="/#privacy">隐私</a><a href="/#pricing">价格</a><a href="/changelog.html"{% if nav == "changelog" %} aria-current="page"{% endif %}>更新日志</a><a href="{{ site.appstore }}" class="btn btn-sm">App Store</a>
+  </div>
+</nav>
+</div>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer class="site-foot">
+  <div class="in">
+    <span class="l"><span>JotBee · ClearSky 出品</span><span>本站无统计、无 Cookie、无第三方脚本。</span></span>
+    <span class="r"><a href="/changelog.html" class="inline is-muted">更新日志</a><a href="/privacy.html" class="inline is-muted">隐私政策</a><a href="https://freejournal.app/" class="inline is-muted" hreflang="en" lang="en">English</a><a href="/voicebee.html" class="inline is-muted">VoiceBee</a><a href="https://tangzhihong.com/" class="inline is-muted">开发者</a><a href="mailto:{{ site.email }}" class="inline is-muted">联系</a></span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "jotbee-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "jotbee.js",
+  "scripts": {
+    "build": "eleventy && python3 tools/subset-fonts.py",
+    "start": "eleventy --serve",
+    "deploy": "./tools/deploy.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/answer2023/jotbee.app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/answer2023/jotbee.app/issues"
+  },
+  "homepage": "https://github.com/answer2023/jotbee.app#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "markdown-it-footnote": "^4.0.0"
+  },
+  "private": true
+}

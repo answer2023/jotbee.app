@@ -1,0 +1,98 @@
+---
+layout: base.njk
+title: JotBee
+description: JotBee 是只属于你自己的日记 App，支持 iPhone、iPad 和 Mac。不用注册账号，没有广告和追踪；日记只经过你自己的 iCloud 同步，开发者看不到；随时导出 Markdown。免费下载，JotBee Plus 可选。
+ogTitle: JotBee — 一个只属于你自己的记录空间
+ogDescription: 不用注册，没有广告；日记只经过你自己的 iCloud，开发者看不到。
+permalink: /
+---
+{%- set ver = collections.changelogDesc[0].data.version %}
+<header class="hero">
+  <img class="app-icon" src="/assets/jotbee-icon-192.png" width="96" height="96" alt="JotBee 图标">
+  <h1>随手记录，<br><span class="hl">酿造生活</span></h1>
+  <p class="lead">打开就写，关掉就走。一个只属于你自己的记录空间。</p>
+  <div class="actions">
+    <a href="{{ site.appstore }}" class="btn">App Store 下载</a>
+    <a href="/changelog.html" class="inline">看看更新了什么</a>
+  </div>
+  <p class="sub">v{{ ver }} · iPhone · iPad · Mac · 免费下载，Plus 可选</p>
+</header>
+
+<section class="section" aria-label="三条原则">
+  <div class="three">
+    <div class="pr"><h3>打开就写</h3><p>启动就是编辑器，不问你要什么，几秒写完一条。</p></div>
+    <div class="pr"><h3>只属于你</h3><p>不用注册，没有服务器，日记只经过你自己的 iCloud，开发者看不到。</p></div>
+    <div class="pr"><h3>带得走</h3><p>全部日记随时导出 Markdown，任何编辑器都能打开，不锁在 App 里。</p></div>
+  </div>
+</section>
+
+<section id="features" class="section stack">
+  <h2 class="h2">能做什么</h2>
+  <div>
+    <div class="row"><span class="t">照片</span><span class="d">四种排版：经典、竖列、拍立得、杂志；单张照片可以点赞、星标、评论，星标的集中在「我的收藏」。</span></div>
+    <div class="row"><span class="t">录音</span><span class="d">日记里录一段或几段语音，iPhone 和 Mac 都能听。</span></div>
+    <div class="row"><span class="t">搜索与标签</span><span class="d">全文搜索；多个标签组合筛选。</span></div>
+    <div class="row"><span class="t">主题与字体</span><span class="d">多套主题，正文字体和字号可以自己选。</span></div>
+    <div class="row"><span class="t">补写过去</span><span class="d">想起哪天就补哪天，已写的日记也能修改时间。</span></div>
+    <div class="row"><span class="t">笔记本</span><span class="d">拖拽排序、合并，也能把日记移到别的笔记本。</span></div>
+    <div class="row"><span class="t">天气和地点</span><span class="d">默认关闭，在设置里打开后才记录。</span></div>
+    <div class="row"><span class="t">9 种语言</span><span class="d">界面语言在设置里随时切换。</span></div>
+  </div>
+</section>
+
+<section id="privacy" class="band">
+  <div class="cols">
+    <div class="col-head">
+      <h2 class="h2">隐私从架构开始</h2>
+      <p>不是承诺，是做法：没有服务器，就没有什么可泄露的。</p>
+      <a href="/privacy.html" class="inline">隐私政策</a>
+    </div>
+    <ul class="facts">
+      <li><strong>无注册</strong>　不要邮箱，不要手机号，打开就能写。</li>
+      <li><strong>无服务器</strong>　日记存在你的设备上，经你自己 iCloud 的私有数据库同步，开发者看不到。</li>
+      <li><strong>无广告，无追踪 SDK</strong>　不接入任何统计或追踪工具。</li>
+      <li><strong>天气和地点默认关闭</strong>　需要时在设置里自己打开，打开后才记录。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="pricing" class="section stack pad-top">
+  <h2 class="h2">价格</h2>
+  <div class="compare">
+    <div class="plan">
+      <h3 class="plan-name">免费</h3>
+      <ul>
+        <li>记录</li><li>照片</li><li>录音</li><li>搜索</li><li>标签</li><li>iCloud 同步</li><li>Markdown 导出</li>
+      </ul>
+    </div>
+    <div class="plan">
+      <h3 class="plan-name">JotBee Plus</h3>
+      <ul>
+        <li>PDF 导出</li><li>更多主题</li><li>更多笔记本</li><li>照片排版</li>
+      </ul>
+    </div>
+  </div>
+  <p class="price num">中国区 ¥12/月 · ¥68/年 · ¥198 永久<span class="small">（月度和年度含 2 周免费试用）</span></p>
+  <p class="early"><strong>早期用户 Plus 永久免费。现在下载，仍是早期用户；App 自动识别，不用领码。</strong></p>
+</section>
+
+<section id="faq" class="section cols">
+  <h2 class="h2">常见问题</h2>
+  <dl class="faq">
+    {%- for f in faq %}
+    <dt class="q">{{ f.q }}</dt>
+    <dd>{{ f.a }}</dd>
+    {%- endfor %}
+  </dl>
+</section>
+
+<section id="story" class="band">
+  <div class="cols">
+    <h2 class="h2">故事</h2>
+    <div class="body">
+      <p>用了很久的日记 App 不再维护，卡顿到打不开。找了一圈没有满意的：太复杂的不要，要注册的不要，界面丑的不要。那就自己做一个。</p>
+      <p>一开始叫 BabyJournal，是给孩子做的成长记录。后来发现，记录这件事不该只属于爸妈。每个人都值得一只帮你采集生活的小蜜蜂。</p>
+      <p class="more"><a href="https://tangzhihong.com/blog/why-i-build.html" class="inline">完整的故事</a></p>
+    </div>
+  </div>
+</section>

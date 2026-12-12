@@ -1,0 +1,25 @@
+{%- set ver = collections.changelogDesc[0].data.version -%}
+{%- set app = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "JotBee",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "iOS 17.0+, iPadOS 17.0+, macOS 14.0+",
+  "softwareVersion": ver,
+  "inLanguage": "zh-CN",
+  "description": "只属于你自己的日记 App。文字、照片、录音记在一起；不用注册账号，没有广告和追踪；日记存在设备上，经你自己的 iCloud 私有数据库同步，开发者没有服务器、看不到内容；可随时导出 Markdown。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY",
+    "description": "免费下载、免费记录；JotBee Plus 可选（中国区 ¥12/月、¥68/年、¥198 永久，月度和年度含 2 周免费试用）；早期用户 Plus 永久免费，App 自动识别，不用领码。"
+  },
+  "downloadUrl": site.appstore,
+  "url": "https://jotbee.app/",
+  "author": { "@type": "Organization", "name": "ClearSky", "url": "https://tangzhihong.com/" }
+} -%}
+{%- set ents = [] -%}
+{%- for f in faq -%}{%- set ents = (ents.push({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }), ents) -%}{%- endfor -%}
+{%- set faqld = { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": ents } -%}
+<script type="application/ld+json">{{ app | dump | safe }}</script>
+<script type="application/ld+json">{{ faqld | dump | safe }}</script>
