@@ -241,3 +241,8 @@ h1,h2,h3,p,ul,ol,blockquote,figure{margin:0}
 @media (max-width:720px){.entry.release{grid-template-columns:minmax(0,1fr)}}
 
 @media (max-width:720px){.nav a.btn{display:none}}
+
+/* English note for international visitors (home, above hero) */
+.en-note{max-width:960px;margin:0 auto;padding:20px 40px 0;font-size:var(--fs-14);line-height:1.6;color:var(--muted)}
+.en-note + .hero{padding-top:clamp(48px,10vh,112px)}
+@media (max-width:720px){.en-note{padding:16px 20px 0}}
