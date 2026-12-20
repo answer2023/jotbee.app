@@ -87,7 +87,10 @@ h1,h2,h3,p,ul,ol,blockquote,figure{margin:0}
 .site-foot .in{border-top:1px solid var(--yellow);padding-top:28px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:var(--fs-14);color:var(--muted)}
 .site-foot .l{display:flex;flex-direction:column;gap:6px}
 .site-foot .l span:first-child{color:var(--ink)}
-.site-foot .r{display:flex;gap:24px;flex-wrap:wrap}
+.site-foot .r{display:flex;gap:24px;flex-wrap:wrap;align-items:center}
+.social-icon{display:inline-flex;align-items:center;color:var(--muted);transition:color 140ms ease-out}
+.social-icon:hover{color:var(--blue)}
+.social-icon svg{display:block}
 .pad-top{padding-top:96px}
 
 /* ---------- pages (blog index / changelog / 404) ---------- */

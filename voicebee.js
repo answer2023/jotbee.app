@@ -391,6 +391,10 @@ const Footer = () => /*#__PURE__*/React.createElement("footer", {
 }, "\u5173\u4E8E")), /*#__PURE__*/React.createElement("div", {
   className: "footer-col"
 }, /*#__PURE__*/React.createElement("h4", null, "Contact"), /*#__PURE__*/React.createElement("a", {
+  href: "https://x.com/answer2024",
+  target: "_blank",
+  rel: "noopener noreferrer"
+}, "X"), /*#__PURE__*/React.createElement("a", {
   href: "voicebee-privacy.html"
 }, "Privacy"), /*#__PURE__*/React.createElement("a", {
   href: "mailto:hi@tangzhihong.com"
