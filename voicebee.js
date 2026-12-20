@@ -209,39 +209,39 @@ const FeaturesGrid = () => {
   const items = [{
     icon: "mic",
     title: "实时识别",
-    desc: "流式语音转文字，边说边出字，八种语言。"
+    desc: "流式语音转文字，边说边出字，八种语言，支持词典专名加速识别。"
   }, {
     icon: "keyboard",
     title: "全局可用",
-    desc: "任何 App，按住快捷键即可语音输入。"
+    desc: "任何 App 按住或单击即可语音输入；录音自动静音外放，切窗自动改复制防误贴。"
   }, {
     icon: "translate",
     title: "一键翻译",
-    desc: "选中文字按 ⌥T，中英自动识别，即刻翻译。"
+    desc: "选中文字按 ⌥T 即刻翻译，也支持录音中口述直译，失败绝不误贴原语言。"
   }, {
     icon: "sparkle",
     title: "AI 润色",
-    desc: "修正同音字、补标点、去口头禅、调语序。"
+    desc: "修正同音字、补标点、去口头禅与改口；超长口述自动智能分段润色不截断。"
   }, {
     icon: "bolt",
     title: "四档风格",
-    desc: "原文 / 轻润色 / 结构化 / 正式，双击修饰键切换。"
+    desc: "原文 / 轻润色 / 结构化 / 正式，支持独立快捷键 ⌥⇧S 或双击修饰键随时切换。"
   }, {
     icon: "globe",
     title: "浮窗预览",
-    desc: "光标附近实时显示，毛玻璃设计。"
+    desc: "光标附近实时跟随，含 7 柱动态声波与 4.5 秒无声麦克风预警。"
   }, {
     icon: "chip",
     title: "多引擎",
-    desc: "本地模型和多家云端大模型，接口由你自己填写。"
+    desc: "支持本地模型与多家云端大模型，接口由你自己填写，自动关冗余思考响应更快。"
   }, {
     icon: "book",
     title: "历史记录",
-    desc: "最近 50 条语音记录，随时回看和重新输入。"
+    desc: "最近 500 条语音记录，原文先落盘防丢稿，支持一键复制与重新润色。"
   }, {
     icon: "lock",
     title: "本地可选",
-    desc: "可选 WhisperKit 引擎（实验性）完全本地识别，音频不出设备；或用 Apple 系统识别。"
+    desc: "支持 Apple 系统识别、WhisperKit 本地离线及可选云端实时识别，断网自动回退本地。"
   }];
   return /*#__PURE__*/React.createElement("section", {
     id: "features",
@@ -287,7 +287,7 @@ const Steps = () => /*#__PURE__*/React.createElement("section", {
   className: "step-num-circle"
 }, "2"), /*#__PURE__*/React.createElement("div", {
   className: "step-text"
-}, /*#__PURE__*/React.createElement("h3", null, "\u677E\u5F00\uFF0C\u6587\u5B57\u4E0A\u5C4F"), /*#__PURE__*/React.createElement("p", null, "\u6587\u5B57\u7ACB\u5373\u8F93\u5165\u5230\u5149\u6807\u4F4D\u7F6E\u3002\u53CC\u51FB Fn \u5207\u6362\u5373\u65F6 / \u6DA6\u8272\u6A21\u5F0F\u3002"))), /*#__PURE__*/React.createElement("div", {
+}, /*#__PURE__*/React.createElement("h3", null, "\u677E\u5F00\uFF0C\u6587\u5B57\u4E0A\u5C4F"), /*#__PURE__*/React.createElement("p", null, "文字立即输入到光标位置；切走窗口自动改复制防误贴。按 ⌥⇧S 可随时切换输出风格。"))), /*#__PURE__*/React.createElement("div", {
   className: "step"
 }, /*#__PURE__*/React.createElement("div", {
   className: "step-num-circle"
@@ -306,6 +306,10 @@ const Changelog = () => /*#__PURE__*/React.createElement("section", {
 }, "\u66F4\u65B0\u65E5\u5FD7"), /*#__PURE__*/React.createElement("h2", null, "\u6301\u7EED\u5728\u6253\u78E8\u3002")), /*#__PURE__*/React.createElement("div", {
   className: "changelog"
 }, /*#__PURE__*/React.createElement("div", {
+  className: "changelog-entry"
+}, /*#__PURE__*/React.createElement("h3", null, "v1.4.0 ", /*#__PURE__*/React.createElement("span", {
+  className: "changelog-date"
+}, "2026.12.20")), /*#__PURE__*/React.createElement("ul", null, /*#__PURE__*/React.createElement("li", null, "新增切窗防误贴守卫与分级剪贴板恢复：松手等待期间切换应用自动降级为复制并提示，绝不误贴到错误窗口，同时保护原剪贴板内容"), /*#__PURE__*/React.createElement("li", null, "新增录音自动静音系统外放（默认开启，可设置关闭）：说话时自动静音扬声器防串麦，结束或取消即刻精准恢复"), /*#__PURE__*/React.createElement("li", null, "浮窗升级为 7 柱实时动态声波，并新增 4.5 秒无声麦克风预警，静音麦不再白说"), /*#__PURE__*/React.createElement("li", null, "云端实时识别新增阿里云百炼引擎：支持把词典专有名词直接注入声学解码层，专名首遍识别更准；网络闪断先自动重连，彻底断网无缝回退本地补识不丢字"), /*#__PURE__*/React.createElement("li", null, "润色与口述直译全面提速加固：自动关闭冗余思考、支持 1800 字以上长稿智能分段润色防截断，口述直译失败绝不把原文贴进外语输入框"), /*#__PURE__*/React.createElement("li", null, "历史记录升级至 500 条后台原子存储并实现「原文先落盘」：润色中途按 Esc 取消或异常退出也不丢稿，正常识别后零音频残留"), /*#__PURE__*/React.createElement("li", null, "新增独立「切换输出风格」快捷键（默认 ⌥⇧S），按住说话与单击切换两种录音模式均可随时一键切换风格"), /*#__PURE__*/React.createElement("li", null, "新增合规可控的轻量上下文感知：绝不读取或上传窗口标题，本地模型默认开启、云端默认关闭，密码管理器与系统设置自动排除"))), /*#__PURE__*/React.createElement("div", {
   className: "changelog-entry"
 }, /*#__PURE__*/React.createElement("h3", null, "v1.3.3 ", /*#__PURE__*/React.createElement("span", {
   className: "changelog-date"
@@ -409,6 +413,6 @@ const App = () => /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PU
 }), /*#__PURE__*/React.createElement(FeatureBlock, {
   eyebrow: "\u9690\u79C1",
   title: "语音可完全在本地处理。",
-  desc: "选用 WhisperKit 引擎（实验性）时，语音完全在本地处理；该引擎首次使用需联网下载模型，之后完全离线运行。选用 Apple 语音识别时，音频由 Apple 系统服务处理（受 Apple 隐私政策约束）。AI 润色和翻译使用你自己的 API Key，仅发送文字，费用透明。"
+  desc: "选用 WhisperKit 引擎（实验性）+ 本地模型时，语音和文字全程不出设备。也支持 Apple 系统识别与可选云端识别（直连你自己的接口，VoiceBee 不中转、不留副本）。绝不读取或上传窗口标题，云端轻量上下文默认关闭，正常识别后零音频残留。"
 }), /*#__PURE__*/React.createElement(FeaturesGrid, null), /*#__PURE__*/React.createElement(Steps, null), /*#__PURE__*/React.createElement(Changelog, null), /*#__PURE__*/React.createElement(CTA, null)), /*#__PURE__*/React.createElement(Footer, null));
 ReactDOM.createRoot(document.getElementById("root")).render(/*#__PURE__*/React.createElement(App, null));
