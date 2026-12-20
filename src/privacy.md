@@ -53,6 +53,6 @@ JotBee 可作为家庭日记工具使用，但我们不会有意从儿童处收�
 
 ## 九、联系我们
 
-如有隐私相关问题，请联系：<a href="mailto:hi@tangzhihong.com">hi@tangzhihong.com</a>
+如有隐私相关问题，请联系：<!--email_off--><a href="mailto:support@tangzhihong.com">support@tangzhihong.com</a><!--/email_off-->
 
 VoiceBee 的隐私政策见 [voicebee-privacy.html](/voicebee-privacy.html)。

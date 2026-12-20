@@ -69,6 +69,6 @@ VoiceBee 不面向 14 岁以下儿童，也不有意收集其个人信息。
 
 ## 九、联系我们
 
-如有隐私相关问题，请联系：[xtry96@gmail.com](mailto:xtry96@gmail.com)
+如有隐私相关问题，请联系：<!--email_off--><a href="mailto:support@tangzhihong.com">support@tangzhihong.com</a><!--/email_off-->
 
 [← 返回 VoiceBee](/voicebee.html)
