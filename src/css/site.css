@@ -249,3 +249,7 @@ h1,h2,h3,p,ul,ol,blockquote,figure{margin:0}
 .en-note{max-width:960px;margin:0 auto;padding:20px 40px 0;font-size:var(--fs-14);line-height:1.6;color:var(--muted)}
 .en-note + .hero{padding-top:clamp(48px,10vh,112px)}
 @media (max-width:720px){.en-note{padding:16px 20px 0}}
+
+/* 未开放下载时的占位按钮 */
+.btn.is-disabled{background:var(--muted);cursor:default}
+.btn.is-disabled:hover{background:var(--muted)}

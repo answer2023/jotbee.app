@@ -7,9 +7,9 @@ const root = path.resolve(__dirname, "..");
 // 源码与工具（顶层）
 const KEEP_TOP = new Set([".git", "src", "tools", "node_modules", "_site", "shots", "package.json", "package-lock.json",
   ".eleventy.js", ".gitignore", "README.md", "docs", ".DS_Store"]);
-// 与本次重做无关的旧文件：VoiceBee 页面及其依赖、域名、原图（可含子路径）
+// 与本次重做无关的旧文件：VoiceBee 隐私页及其样式、域名、原图（可含子路径）。voicebee.html 已改由 src/voicebee.njk 生成（2026-12-20）
 const KEEP_FILES = [
-  "voicebee.html", "voicebee.js", "voicebee-privacy.html", "styles.css", "tweaks-panel.js",
+  "voicebee-privacy.html", "styles.css", "tweaks-panel.js",
   "assets/favicon-voicebee.png", "assets/voicebee-icon.png", "assets/squircle.svg",
   "assets/jotbee-icon.png", "CNAME",
 ];
