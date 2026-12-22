@@ -4,7 +4,7 @@
 
 ## 要点
 
-- 当前版本：1.5.3。
+- 当前版本：1.6.0。
 - 设备：iPhone、iPad（iOS / iPadOS 17.0+）、Mac（macOS 14.0+），9 种界面语言。
 - 记录：文字、照片、录音记在一起；四种照片排版（经典、竖列、拍立得、杂志）；单张照片可点赞、星标、评论，星标照片集中在「我的收藏」；全文搜索、多标签筛选；多套主题，可选正文字体和字号；可补写过去的日子、修改日记时间；笔记本可拖拽排序、合并、移动日记。
 - 隐私：不用注册；没有开发者服务器；日记存在设备上，经用户自己的 iCloud 私有数据库同步；无广告；无统计或追踪 SDK。
@@ -19,4 +19,4 @@
 - [更新日志](https://jotbee.app/changelog.html)
 - [隐私政策](https://jotbee.app/privacy.html)
 - [英文站](https://freejournal.app/)
-- [开发者](https://tangzhihong.com/)
+- [开发者 ClearSky（X）](https://x.com/answer2024)

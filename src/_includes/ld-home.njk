@@ -16,7 +16,7 @@
   },
   "downloadUrl": site.appstore,
   "url": "https://jotbee.app/",
-  "author": { "@type": "Organization", "name": "ClearSky", "url": "https://tangzhihong.com/" }
+  "author": { "@type": "Organization", "name": "ClearSky", "url": "https://x.com/answer2024" }
 } -%}
 {%- set ents = [] -%}
 {%- for f in faq -%}{%- set ents = (ents.push({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }), ents) -%}{%- endfor -%}
