@@ -253,3 +253,25 @@ h1,h2,h3,p,ul,ol,blockquote,figure{margin:0}
 /* 未开放下载时的占位按钮 */
 .btn.is-disabled{background:var(--muted);cursor:default}
 .btn.is-disabled:hover{background:var(--muted)}
+
+/* 首屏手机图 + 截图横滑条（纯 CSS，无脚本） */
+.hero.has-shot{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;align-items:center}
+.hero-text{display:flex;flex-direction:column;gap:28px}
+.hero-shot{display:block;width:100%;height:auto;border-radius:12px}
+.shots{max-width:960px;margin:0 auto;padding:0 40px 96px}
+.shots ul{list-style:none;margin:0;padding:0 0 16px;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:var(--underline) transparent}
+.shots ul:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:12px}
+.shots li{flex:none;width:250px;scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;border-radius:12px}
+.new-note{margin-top:-20px}
+.hero-text .lead,.hero-text .sub{text-wrap:balance}
+#new + #features{padding-top:0}
+@media (max-width:860px){
+  .hero.has-shot{grid-template-columns:minmax(0,1fr);gap:40px}
+  .hero-shot{max-width:340px;margin:0 auto}
+}
+@media (max-width:720px){
+  .shots{padding:0 0 64px 24px}
+  .shots li{width:236px}
+  .shots li:last-child{margin-right:24px}
+}

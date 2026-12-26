@@ -1,24 +1,37 @@
 ---
 layout: base.njk
 title: JotBee
-description: JotBee 是只属于你自己的日记 App，支持 iPhone、iPad 和 Mac。不用注册账号，没有广告和追踪；日记只经过你自己的 iCloud 同步，开发者看不到；随时导出 Markdown。免费下载，JotBee Plus 可选。
+description: JotBee 是只属于你自己的日记 App，支持 iPhone、iPad、Mac 和 Apple Watch。不用注册账号，没有广告和追踪；日记只经过你自己的 iCloud 同步，开发者看不到；随时导出 Markdown。免费下载，JotBee Plus 可选。
 ogTitle: JotBee — 一个只属于你自己的记录空间
 ogDescription: 不用注册，没有广告；日记只经过你自己的 iCloud，开发者看不到。
 permalink: /
 ---
 {%- set ver = collections.changelogDesc[0].data.version %}
-<p class="en-note" lang="en">JotBee is a private journal for iPhone, iPad and Mac. No account and no ads; your entries stay on your devices and sync through your own iCloud. <a href="https://freejournal.app/" class="inline" hreflang="en">Read this in English →</a></p>
+<p class="en-note" lang="en">JotBee is a private journal for iPhone, iPad, Mac and Apple Watch. No account and no ads; your entries stay on your devices and sync through your own iCloud. <a href="https://freejournal.app/" class="inline" hreflang="en">Read this in English →</a></p>
 
-<header class="hero">
+<header class="hero has-shot">
+  <div class="hero-text">
   <img class="app-icon" src="/assets/jotbee-icon-192.png" width="96" height="96" alt="JotBee 图标">
   <h1>随手记录，<br><span class="hl">酿造生活</span></h1>
-  <p class="lead">打开就写，关掉就走。一个只属于你自己的记录空间。</p>
+  <p class="lead">打开就写，关掉就走。<br>一个只属于你自己的记录空间。</p>
   <div class="actions">
     <a href="{{ site.appstore }}" class="btn">App Store 下载</a>
     <a href="/changelog.html" class="inline">看看更新了什么</a>
   </div>
-  <p class="sub">v{{ ver }} · iPhone · iPad · Mac · 免费下载，Plus 可选</p>
+  <p class="sub">v{{ ver }} · iPhone · iPad · Mac · Apple Watch · 免费下载，Plus 可选</p>
+  </div>
+  <img class="hero-shot" src="/assets/shots/hero.webp" width="760" height="1179" alt="JotBee 的时间线：一天一页，照片和文字排在一起">
 </header>
+
+<section class="shots" aria-label="App 截图">
+  <ul tabindex="0" aria-label="App 截图">
+    <li><img src="/assets/shots/02.webp" width="600" height="1304" loading="lazy" alt="录音转成文字，先看、能改，再写进日记"></li>
+    <li><img src="/assets/shots/03.webp" width="600" height="1304" loading="lazy" alt="同一篇日记的四种照片排版"></li>
+    <li><img src="/assets/shots/04.webp" width="600" height="1304" loading="lazy" alt="给单张照片点赞、加星标、写评论"></li>
+    <li><img src="/assets/shots/05.webp" width="600" height="1304" loading="lazy" alt="用全文搜索和标签找到写过的日记"></li>
+    <li><img src="/assets/shots/06.webp" width="600" height="1304" loading="lazy" alt="导出 PDF，照片不裁切、不跨页"></li>
+  </ul>
+</section>
 
 <section class="section" aria-label="三条原则">
   <div class="three">
@@ -28,13 +41,24 @@ permalink: /
   </div>
 </section>
 
+<section id="new" class="section stack">
+  <h2 class="h2">最近新增</h2>
+  <p class="small new-note">先在 iPhone 和 iPad 上可用，Mac 版目前是 {{ site.macVersion }}。</p>
+  <div>
+    <div class="row"><span class="t">给未来写信</span><span class="d">选一个未来的日子，写给那时的自己。到了那天，信会出现在当天的时间线上。</span></div>
+    <div class="row"><span class="t">Apple Watch</span><span class="d">抬手说一句或录一段，就是一条日记；表盘小组件点一下就能记。</span></div>
+    <div class="row"><span class="t">小组件与快捷指令</span><span class="d">在主屏幕、锁屏上一点就开始写，也可以用 Siri 和快捷指令。</span></div>
+    <div class="row"><span class="t">那年今日</span><span class="d">看看往年的今天写了什么，还能按周回看。属于 Plus。</span></div>
+  </div>
+</section>
+
 <section id="features" class="section stack">
   <h2 class="h2">能做什么</h2>
   <div>
     <div class="row"><span class="t">照片</span><span class="d">四种排版：经典、竖列、拍立得、杂志；单张照片可以点赞、星标、评论，星标的集中在「我的收藏」。</span></div>
-    <div class="row"><span class="t">录音</span><span class="d">日记里录一段或几段语音，iPhone 和 Mac 都能听。</span></div>
+    <div class="row"><span class="t">录音</span><span class="d">日记里录一段或几段语音，iPhone 和 Mac 都能听；录音转文字属于 Plus。</span></div>
     <div class="row"><span class="t">搜索与标签</span><span class="d">全文搜索；多个标签组合筛选。</span></div>
-    <div class="row"><span class="t">主题与字体</span><span class="d">多套主题，正文字体和字号可以自己选。</span></div>
+    <div class="row"><span class="t">主题与字体</span><span class="d">8 套主题，正文字体和字号可以自己选。</span></div>
     <div class="row"><span class="t">补写过去</span><span class="d">想起哪天就补哪天，已写的日记也能修改时间。</span></div>
     <div class="row"><span class="t">笔记本</span><span class="d">拖拽排序、合并，也能把日记移到别的笔记本。</span></div>
     <div class="row"><span class="t">天气和地点</span><span class="d">默认关闭，在设置里打开后才记录。</span></div>
@@ -64,18 +88,19 @@ permalink: /
     <div class="plan">
       <h3 class="plan-name">免费</h3>
       <ul>
-        <li>记录</li><li>照片</li><li>录音</li><li>搜索</li><li>标签</li><li>iCloud 同步</li><li>Markdown 导出</li>
+        <li>记录</li><li>照片</li><li>录音</li><li>搜索</li><li>标签</li><li>8 套主题</li><li>iCloud 同步</li><li>Markdown 导出</li>
       </ul>
     </div>
     <div class="plan">
       <h3 class="plan-name">JotBee Plus</h3>
       <ul>
-        <li>PDF 导出</li><li>更多笔记本</li><li>照片排版</li>
+        <li>录音转文字</li><li>PDF 导出</li><li>照片排版、点赞和评论</li><li>那年今日</li><li>更多笔记本</li>
       </ul>
     </div>
   </div>
   <p class="price num">中国区 ¥6/月 · ¥38/年 · ¥98 永久<span class="small">（月度和年度含 2 周免费试用）</span></p>
   <p class="early"><strong>早期用户 Plus 永久免费，App 自动识别，不用领码。新用户订阅 Plus，前 2 周免费试用。</strong></p>
+  <p class="small">主题全部免费从 1.6.1 开始，Mac 版目前是 {{ site.macVersion }}。</p>
 </section>
 
 <section id="faq" class="section cols">
