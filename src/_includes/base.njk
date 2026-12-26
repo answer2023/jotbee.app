@@ -20,8 +20,8 @@
 <meta property="og:image" content="{{ site.url }}{{ ogImage or '/assets/og.png' }}">
 <meta name="twitter:card" content="{% if ogImage %}summary{% else %}summary_large_image{% endif %}">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/serif-900-core.woff2">
-<link rel="stylesheet" href="/css/fonts.css">
-<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/fonts.css?v={{ cssVersion }}">
+<link rel="stylesheet" href="/css/site.css?v={{ cssVersion }}">
 {% if page.url == "/" %}{% include "ld-home.njk" %}{% endif %}
 </head>
 <body>
